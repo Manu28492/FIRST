@@ -1,0 +1,31 @@
+Enter number of productions: 8
+Enter productions:
+Use # for epsilon (example: E=#)
+E=TX
+X=+TX
+X=#
+T=FY
+Y=*FY
+Y=#
+F=(E)
+F=i
+
+Enter non-terminal (0 to exit): E
+FIRST(E) = { ( i }
+
+Enter non-terminal (0 to exit): X
+FIRST(X) = { + # }
+
+Enter non-terminal (0 to exit): T
+FIRST(T) = { ( i }
+
+Enter non-terminal (0 to exit): Y
+FIRST(Y) = { * # }
+
+Enter non-terminal (0 to exit): F
+FIRST(F) = { ( i }
+
+Enter non-terminal (0 to exit): 0
+
+Process returned 0 (0x0)   execution time : 64.892 s
+Press any key to continue.

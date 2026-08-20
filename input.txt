@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int main() {
+    int num1 = 25;
+    int num2 = 15;
+    int difference = num1 - num2;
+
+    if (difference != 0) {
+        printf("Difference = %d", difference);
+    }
+
+    return 0;
+}
